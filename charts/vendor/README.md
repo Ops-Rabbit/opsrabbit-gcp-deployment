@@ -2,8 +2,8 @@
 
 These readable chart directories were extracted from packages generated with
 `helm package` from upstream OpenSandbox
-commit `db708c218771a8d311356f0e96552c15df6e097a`, release 1.2.1.
-Source: https://github.com/opensandbox-group/OpenSandbox/tree/db708c218771a8d311356f0e96552c15df6e097a/manifests/charts
+commit `8408f65fbee36f6ffc04f04569ecb8cb3164983f`, release 1.3.0.
+Source: https://github.com/opensandbox-group/OpenSandbox/tree/8408f65fbee36f6ffc04f04569ecb8cb3164983f/manifests/charts
 
 Upstream chart source carries Apache-2.0 notices. No chart templates were modified.
 The installer supplies runtime overrides separately. `source-sha256.json` pins
@@ -14,10 +14,10 @@ gateway and server versions aligned. Optional fast-sandbox components are disabl
 
 | Package | SHA-256 |
 | --- | --- |
-| base-1.2.1.tgz | 0460b2571788adae499f65f60c6b4b0eb0c31cddcc5dc178b76e758229554583 |
-| opensandbox-controller-1.2.1.tgz | a6faa7add1375f63520775d4b99f5db38d3c8c854e7b90326d5fcda6b5550535 |
-| ingress-gateway-1.2.1.tgz | 9259ab70c5a2c3d9323e659e67a288af130fc196ad50a869c21c9bb44826aa95 |
-| opensandbox-server-1.2.1.tgz | ba5995c3b37d97dcc59c85b671525efd74ed10deb747b53d6c348aff8bb55b38 |
+| base-1.3.0.tgz | 1639466eac57ad145877b92619484fc2f4c260ce3da529c454a720e20000245f |
+| opensandbox-controller-1.3.0.tgz | ac0e84df8886c6df4d72d9b903e885e05eaf6e0bc9c8176b0e1db9522da1e915 |
+| ingress-gateway-1.3.0.tgz | 97771d269fe810ed60056bb9ae2062f1173998d6e03d9c7469090f8280344b89 |
+| opensandbox-server-1.3.0.tgz | aa3010d0cee49a46ff552e7a3c8539124737fb39b0c7d44c59344e8f61dcd776 |
 
 Release status: integration is under development. Packaging and Terraform
 validation do not establish customer readiness or Autopilot compatibility.

@@ -14,10 +14,13 @@ therefore trusts these components with cluster-wide access; it does not claim
 namespace-restricted RBAC. Shared-cluster support requires separate design and
 acceptance before it can be enabled.
 
-The 1.2.1 server chart also grants `patch` on `sandbox.fast.io/sandboxes` for
-upstream idle-policy annotations. This installer disables the Fast Sandbox CRDs
-and gateway wake-on-access. The server's permissions still apply cluster-wide
-where those resources exist.
+The 1.3.0 controller chart removes Secret read permissions and
+adds `create` on `pods/exec`. The server chart still grants cluster-wide
+Secret access and `patch` on `sandbox.fast.io/sandboxes`, and adds
+`get`, `list`, and `watch` on `sandbox.fast.io/sandboxpools`.
+The installer disables the Fast Sandbox CRDs, caller authorization and gateway
+wake-on-access. The server's permissions apply cluster-wide wherever those
+resources exist.
 
 Owner clarification on 2026-11-02 limits immediate delivery to dedicated Standard
 and Autopilot installations. Shared GKE is a future requirement. Keep upstream

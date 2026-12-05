@@ -40,7 +40,7 @@ locals {
   opensandbox_chart_images = {
     for component in ["controller", "server", "gateway"] : component => {
       repository = try(split("@", var.opensandbox_images[component])[0], "missing")
-      tag        = "release-1.2.1@${try(split("@", var.opensandbox_images[component])[1], "sha256:missing")}"
+      tag        = "release-1.3.0@${try(split("@", var.opensandbox_images[component])[1], "sha256:missing")}"
     }
   }
 }
@@ -91,7 +91,7 @@ resource "helm_release" "opensandbox_base" {
   values = [yamlencode({ fastSandbox = {
     crds       = { install = false }
     namespaces = { createSystem = false, create = false }
-    rbac       = { create = false }
+    callerAuth = { enabled = false }
   } })]
   depends_on = [google_container_node_pool.opsrabbit, google_container_cluster.autopilot, google_artifact_registry_repository_iam_member.gke_autopilot_pull, google_project_iam_member.gke_autopilot_default_role]
 }

@@ -8,7 +8,7 @@ annotations:
       url: https://github.com/opensandbox-group/OpenSandbox/issues
   artifacthub.io/prerelease: "false"
 apiVersion: v2
-appVersion: 1.2.1
+appVersion: 1.3.0
 description: Helm chart for deploying the OpenSandbox ingress gateway (components/ingress)
 home: https://github.com/opensandbox-group/OpenSandbox
 keywords:
@@ -16,11 +16,11 @@ keywords:
 - kubernetes
 - ingress
 - gateway
-kubeVersion: '>=1.21.1-0'
+kubeVersion: '>=1.22.0-0'
 maintainers:
 - name: OpenSandbox Team
 name: ingress-gateway
 sources:
 - https://github.com/opensandbox-group/OpenSandbox/tree/main/manifests/charts/ingress-gateway
 - https://github.com/opensandbox-group/OpenSandbox/tree/main/components/ingress
-version: 1.2.1
+version: 1.3.0
